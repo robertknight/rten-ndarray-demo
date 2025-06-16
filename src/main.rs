@@ -2,7 +2,7 @@ use std::error::Error;
 use std::fs;
 
 use image::imageops::{resize, FilterType};
-use image::io::Reader as ImageReader;
+use image::ImageReader;
 use ndarray::{s, Array2, Array4};
 use rten::Model;
 use rten_tensor::prelude::*;
