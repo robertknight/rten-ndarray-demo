@@ -27,6 +27,9 @@ Top class: tabby cat (score: 16.08712)
   using the `export-timm-model.py` script in the RTen repo, then converted using
   RTen's ONNX => .rten conversion scripts.
 
+  **Update:** Converting models from ONNX to rten format is no longer needed. As of v0.23,
+  RTen can load and run models in ONNX format directly.
+
 - Cat image from https://en.wikipedia.org/wiki/Tabby_cat
 
 - ImageNet labels from https://github.com/anishathalye/imagenet-simple-labels
